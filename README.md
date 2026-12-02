@@ -10,7 +10,7 @@
 ![result](results/demo_sim/comparison.png)
 
 演示场景用的是 [Moraine Lake](https://commons.wikimedia.org/wiki/File:Moraine_Lake_17092005.jpg)
-（Wikimedia Commons，Public domain，作者 Gorgo），放在 `assets/moraine_lake.jpg`。
+（Wikimedia Commons，Public domain，作者 Gorgo）
 
 ## 结果
 
