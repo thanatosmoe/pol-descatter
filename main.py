@@ -69,7 +69,7 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     a.add_argument("--denoise-strength", type=float, default=0.06)
     a.add_argument("--bg-roi", default=None)
 
-    p.add_argument("--dpi", type=int, default=240)
+    p.add_argument("--dpi", type=int, default=150)
     p.add_argument("--no-save-frames", action="store_true")
     return p.parse_args(argv)
 
@@ -202,7 +202,7 @@ def print_metrics(ev: Dict[str, Dict[str, float]], note: str = "") -> List[str]:
 
 def plot_comparison(stokes: StokesImage, res: DescatterResult, gt: Optional[np.ndarray],
                     sim: Optional[SimulationResult], ev: Dict[str, Dict[str, float]],
-                    out_png: Path, dpi: int = 240) -> None:
+                    out_png: Path, dpi: int = 150) -> None:
     st = stokes.luminance()
     s0 = to_3ch(stokes.s0)
     dolp = st.dolp
